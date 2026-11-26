@@ -8,11 +8,19 @@ Weekend Away is a website that allows the user to browse a list of UK restaurant
 
 ## Getting Started/Code Installation
 
-To access and run the code for this project, follow these steps:
+## Run it locally
 
- - Download or clone the project repository from GitHub. You can do this by clicking on the green "Code" button and selecting "Download ZIP" to download a zipped version of the code, or by copying the repository URL and running git clone in your terminal.
- - Once you have the code downloaded or cloned, open the project folder in your code editor of choice.
- - Open the index.html file in your web browser to view the project.
+1. Clone the repo and open the project folder in your code editor.
+2. Create a `.env` file in the project root and add your Wyre Data API key:
+   ```
+   REACT_APP_API_KEY=your-key-here
+   ```
+3. Install and start:
+   ```
+   npm install
+   npm start
+   ```
+4. Open http://localhost:3000.
 
 ## Timeframe
 5 days - solo project
