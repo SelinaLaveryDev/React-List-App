@@ -13,7 +13,7 @@ Weekend Away is a website that allows the user to browse a list of UK restaurant
 1. Clone the repo and open the project folder in your code editor.
 2. Create a `.env` file in the project root and add your Wyre Data API key:
    ```
-   REACT_APP_API_KEY=your-key-here
+   REACT_APP_X_RapidAPI_Key=your-key-here
    ```
 3. Install and start:
    ```
